@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IRI",
+    "III"
+  ],
+  "key": {
+    "I": { "tag": "c:ingots/iron" },
+    "R": { "tag": "c:dusts/redstone" }
+  },
+  "result": {
+    "id": "corescada:server_rack",
+    "count": 1
+  }
+}

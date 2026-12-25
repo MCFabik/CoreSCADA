@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "corescada:block/server_rack_front",
+    "north": "corescada:block/server_rack_front",
+    "south": "corescada:block/server_rack_back",
+    "east": "corescada:block/server_rack_right",
+    "west": "corescada:block/server_rack_left",
+    "up": "corescada:block/server_rack_top",
+    "down": "corescada:block/server_rack_bottom"
+  }
+}

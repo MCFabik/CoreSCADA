@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "I I",
+    "I I"
+  ],
+  "key": {
+    "P": { "item": "corescada:wall_panel" },
+    "I": { "tag": "c:ingots/iron" }
+  },
+  "result": {
+    "id": "corescada:console_desk",
+    "count": 1
+  }
+}

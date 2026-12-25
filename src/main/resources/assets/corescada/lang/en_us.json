@@ -1,0 +1,24 @@
+{
+  "itemGroup.corescada": "CoreSCADA",
+
+  "block.corescada.server_rack": "Server Rack",
+  "block.corescada.server_rack_vent": "Server Rack Vent",
+  "block.corescada.cable_tray": "Cable Tray",
+  "block.corescada.console_desk": "Console Desk",
+  "block.corescada.wall_panel": "Wall Panel",
+  "block.corescada.slanted_console_slab": "Slanted Console Slab",
+
+  "item.corescada.rtu_drive": "RTU SCADA Drive",
+  "item.corescada.safety_drive": "Safety SCADA Drive",
+  "item.corescada.condenser_drive": "Condenser SCADA Drive",
+  "item.corescada.turbine_drive": "Turbine SCADA Drive",
+
+  "screen.corescada.console_config.title": "Console Target Computer",
+  "screen.corescada.console_config.id_label": "Computer ID",
+  "screen.corescada.console_config.hint": "Enter target CC:Tweaked computer ID (-1 to clear):",
+
+  "message.corescada.no_target_computer": "No target computer linked. Shift + Right-click to configure.",
+  "message.corescada.computer_not_found": "Linked computer #%s not found in loaded range.",
+  "message.corescada.target_saved": "Target computer ID set to %s.",
+  "message.corescada.computer_linked": "Computer #%s linked, but no menu provider is available."
+}

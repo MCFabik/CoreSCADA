@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "corescada:block/wall_panel" },
+    "facing=east":  { "model": "corescada:block/wall_panel", "y": 90 },
+    "facing=south": { "model": "corescada:block/wall_panel", "y": 180 },
+    "facing=west":  { "model": "corescada:block/wall_panel", "y": 270 }
+  }
+}

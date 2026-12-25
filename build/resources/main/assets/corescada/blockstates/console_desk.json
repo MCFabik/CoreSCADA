@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "corescada:block/console_desk" },
+    "facing=east":  { "model": "corescada:block/console_desk", "y": 90 },
+    "facing=south": { "model": "corescada:block/console_desk", "y": 180 },
+    "facing=west":  { "model": "corescada:block/console_desk", "y": 270 }
+  }
+}
