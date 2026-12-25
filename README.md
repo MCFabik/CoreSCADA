@@ -19,4 +19,4 @@ Industrial control room decoration blocks and CC:Tweaked SCADA drive integration
 
 ## Disclosures & Credits
 - AI was used to assist with parts of the Java/Lua code and project descriptions; all code and assets were manually reviewed, adapted, and tested.
-- If textures are adapted from third-party packs/mods, document the original work and license here.
+- Textures were adapted and edited from [CC: Industrialized](https://modrinth.com/resourcepack/cc-industrialized) by **6ixB** (licensed under **CC-BY-4.0**), which permits derivative redistribution with attribution.
